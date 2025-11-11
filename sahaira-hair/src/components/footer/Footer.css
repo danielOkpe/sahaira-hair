@@ -1,0 +1,30 @@
+/* Section Footer/Brand */
+.footer-brand {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 20px;
+    background-color: #1a1410;
+}
+
+.footer-logo-text {
+    font-size: 4.5em;
+    font-weight: 300;
+    letter-spacing: 8px;
+    text-align: center;
+    color: #d4af37;
+    text-transform: uppercase;
+}
+
+@media screen and (max-width: 768px) {
+    .footer-logo-text {
+        font-size: 2.5em;
+        letter-spacing: 4px;
+    }
+
+    .cta-button {
+        padding: 15px 35px;
+        font-size: 0.9em;
+    }  
+
+}
